@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f1115;
+  color: #e8ebf0;
+  --chrome-bg: #202124;
+  --app-bg: #080d13;
+  --sidebar-bg: #202124;
+  --canvas-bg: #090e15;
+  --panel-bg: #22262d;
+  --card-bg: #171c24;
+  --composer-bg: #252a31;
+  --message-bg: #171c24;
+  --chip-bg: #30353d;
+  --active: #343536;
+  --hover: #2b2d30;
+  --border: #31363f;
+  --border-soft: #2f343c;
+  --text: #edf1f7;
+  --muted: #a8adb7;
+  --subtle: #777e89;
+  --accent: #f27a2f;
+  --send-bg: #a8adb7;
+  --send-text: #17191d;
+}
+
+:root[data-theme="green"] {
+  --chrome-bg: #16211d;
+  --app-bg: #07110d;
+  --sidebar-bg: #14201b;
+  --canvas-bg: #091410;
+  --panel-bg: #1a2822;
+  --card-bg: #102019;
+  --composer-bg: #1d2b25;
+  --active: #25382f;
+  --hover: #20322a;
+  --border: #2d4439;
+  --accent: #42c79c;
+}
+
+:root[data-theme="graphite"] {
+  --chrome-bg: #202020;
+  --app-bg: #101010;
+  --sidebar-bg: #202020;
+  --canvas-bg: #121212;
+  --panel-bg: #252525;
+  --card-bg: #191919;
+  --composer-bg: #2b2b2b;
+  --active: #363636;
+  --hover: #303030;
+  --border: #3a3a3a;
+  --accent: #d2d7df;
+}
+
+:root[data-theme="indigo"] {
+  --chrome-bg: #171a2d;
+  --app-bg: #090c1a;
+  --sidebar-bg: #15192a;
+  --canvas-bg: #0b1020;
+  --panel-bg: #20243a;
+  --card-bg: #151b31;
+  --composer-bg: #252b42;
+  --active: #303753;
+  --hover: #29304a;
+  --border: #343c5e;
+  --accent: #8da2ff;
+}
+
+:root[data-theme="warm"] {
+  --chrome-bg: #211d1a;
+  --app-bg: #11100e;
+  --sidebar-bg: #211d1a;
+  --canvas-bg: #141210;
+  --panel-bg: #2a2520;
+  --card-bg: #1d1916;
+  --composer-bg: #2f2924;
+  --active: #3a332c;
+  --hover: #332d27;
+  --border: #433a32;
+  --accent: #e4a15d;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --chrome-bg: #e8e5df;
+  --app-bg: #f4f1eb;
+  --sidebar-bg: #e7e3dc;
+  --canvas-bg: #f7f5f0;
+  --panel-bg: #ffffff;
+  --card-bg: #eeeae2;
+  --composer-bg: #ffffff;
+  --message-bg: #ffffff;
+  --chip-bg: #e9e4db;
+  --active: #dcd6cb;
+  --hover: #e1dcd3;
+  --border: #cbc4b8;
+  --border-soft: #ded8cc;
+  --text: #1f242b;
+  --muted: #606872;
+  --subtle: #8a929b;
+  --accent: #c56a2b;
+  --send-bg: #252a31;
+  --send-text: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0f1115;
+}
+
+.codex-nav-button {
+  display: flex;
+  height: 38px;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 0 8px;
+  text-align: left;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.codex-nav-button:hover,
+.icon-soft:hover,
+.menu-item:hover {
+  background: var(--hover);
+}
+
+.icon-soft {
+  display: inline-flex;
+  height: 34px;
+  width: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+.icon-soft:hover {
+  color: var(--text);
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.runtime-notice {
+  display: flex;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  padding: 14px 16px;
+}
+
+.runtime-chip {
+  border-radius: 6px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 2px 7px;
+  font-size: 12px;
+  color: #fde68a;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
